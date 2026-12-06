@@ -718,17 +718,38 @@ a {
 }
 
 .package-footnote {
-    margin-top: 20px;
-    color: #7e8b9b;
-    font-size: .75rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 22px;
+    padding: 18px 20px;
+    border: 1px solid rgba(85, 169, 255, .35);
+    border-radius: 10px;
+    background: rgba(85, 169, 255, .08);
+    color: #cbd8e8;
+    font-size: .82rem;
     line-height: 1.7;
 }
 
-.package-footnote i {
+.package-footnote > i {
+    flex-shrink: 0;
+    margin-top: 2px;
     color: var(--blue);
-    margin-right: 5px;
+    font-size: 1.3rem;
 }
 
+.package-footnote strong {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--blue);
+    font-size: .78rem;
+    letter-spacing: .08em;
+}
+
+.package-footnote p {
+    margin: 0;
+    color: #aeb9c9;
+}
 
 /* ==========================================
    12. SECCIÓN DE ADICIONALES
